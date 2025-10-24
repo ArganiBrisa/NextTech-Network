@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #5281b1;
+}
+
+.container {
+  background-color: rgb(156, 211, 211);
+  margin: 0;
+  padding: 12px;
+
+}
+.inicio{
+  background-color: #0e151b;
+  margin: 0;
+  padding: 0;
+}
+
+.btn {
+  background-color: #0074d9;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.formulario input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 250px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+/*ignora*/
+.inicio{
+  background-color: red;
+  margin: 0;
+
+}
+
+.box1{
+  background-color: blue;
+  grid-area: uno;
+}
+.box2{
+  background-color: rgb(21, 21, 72);
+  grid-area: segundo;
+}
+.box3{
+  background-color: rgb(158, 26, 141);
+  grid-area: tercero;
+  
+}
+.box4{
+  background-color: rgb(114, 105, 33);
+  grid-area: cuarto;
+}
+.box5{
+  background-color: rgb(202, 145, 71);
+  grid-area: quinto;
+}
+.ContenedorGrande{
+  min-height: 100vh;
+    background-color: rgb(192, 210, 192);
+  display: grid;
+  gap: 4px;
+  grid-template: 
+  "uno uno " 30px
+  "segundo segundo" 40px
+  "tercero tercero" auto
+  "cuarto cuarto" 30px
+  " quinto quinto" 40px;
+}
+@media (min-width: 1000px){
+    .ContenedorGrande{
+    grid-template: 
+    "uno segundo" 300px
+    "tercero cuarto" auto
+    "quinto quinto" 400px /
+    auto 100px;
+  }
+}

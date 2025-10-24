@@ -1,0 +1,12 @@
+[
+    {
+    "Nombre":"Brisa Argani" ,
+    "rol": "Programadora",
+    "imgSrc": ""
+    },
+    {
+    "Nombre":"Lucio Petruccio" ,
+    "rol": "Tutor",
+    "imgSrc": "public/img/Generaciont.png"
+    }
+]
